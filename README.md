@@ -162,14 +162,35 @@ O projeto está pronto para deploy em qualquer plataforma que suporte aplicaçõ
 
 Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
 
+## 👨‍💻 Autor
+
+**Harry Schlorke**  
+*Desenvolvedor Full Stack | Estudante de Sistemas de Informação*
+
+### 🔗 Contatos e Links
+
+- **🌐 Portfólio**: [harryschlorke.com](https://harryschlorke.com)
+- **💼 LinkedIn**: [harry-schlorke](https://www.linkedin.com/in/harry-schlorke/)
+- **🐙 GitHub**: [Schlorke](https://github.com/Schlorke?tab=repositories)
+- **📸 Instagram**: [@harryschlorke](https://www.instagram.com/harryschlorke/)
+- **🖼️ Gravatar**: [harryschlorke](https://gravatar.com/harryschlorke)
+
+### 📧 Emails de Contato
+
+- **💼 Profissional**: [ti@harryschlorke.com](mailto:ti@harryschlorke.com)
+- **🎓 Acadêmico**: [harry.8314900@edu.univali.br](mailto:harry.8314900@edu.univali.br)
+- **👤 Pessoal**: [harryschlorke@gmail.com](mailto:harryschlorke@gmail.com)
+
+### 📱 Outros Contatos
+
+- **📞 Telefone**: (51) 9 9815-8015
+- **📍 Localização**: Porto Alegre – RS, Brasil
+
 ## 📞 Suporte
 
-Para suporte, abra uma issue no GitHub ou entre em contato:
-
-- 📧 Email: suporte@littlelemon.com
-- 🌐 Website: https://littlelemon.com
-- 📱 Telefone: (11) 9999-9999
+Para suporte ou dúvidas sobre o projeto, entre em contato através dos canais acima ou abra uma issue no GitHub.
 
 ---
 
-**Desenvolvido com ❤️ para o Little Lemon Restaurant**
+**Desenvolvido com ❤️ por Harry Schlorke para o Coursera Capstone Project**  
+*Little Lemon Restaurant Booking System*
